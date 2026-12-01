@@ -13,6 +13,7 @@
     "test:watch": "vitest",
     "test:e2e": "playwright test",
     "demo:video": "playwright test -c playwright.walkthrough.config.ts",
+    "demo:tour": "playwright test -c playwright.app-tour.config.ts",
     "format": "prettier --write .",
     "prepare": "husky"
   },
